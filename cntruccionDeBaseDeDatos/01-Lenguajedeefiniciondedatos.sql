@@ -131,3 +131,67 @@ insert into profesor(numero_nomina,apellido_materno,nombre)
 values('354325', 'ricarda' , 'aled')
 
 -- restriccion unique 
+
+create table categoria(
+	categoria_id int not null primary key identity (1,1),
+	nombre varchar (20) not null unique,
+	-- el bit es 1 o 0
+	activo bit not null 
+);
+go
+
+insert into categoria
+value (UPPER ('carnes frias'),1);
+
+drop table categoria
+
+create table categoria(
+	categoria_id int not null identity (1,1),
+	constraint pk_categoria
+	primary key (categoria_id),
+	nombre varchar (20) not null
+	constraint uq_categoria_nombre
+	unique,
+	-- el bit es 1 o 0
+	activo bit not null 
+);
+go
+
+drop table categoria 
+----------------------------------------------------
+
+create table categoria(
+	categoria_id int not null identity (1,1),
+	nombre varchar (20) not null
+	-- el bit es 1 o 0
+	activo bit not null,
+	constraint pk_categoria
+	primary key (categoria_id),
+	constraint uq_categoria_nombre 
+	unique (nombre)
+);
+go
+
+------------------------------------------------------
+create table categoria(
+	categoria_id int not null identity (1,1),
+	nombre varchar (20) not null,
+	-- el bit es 1 o 0
+	activo bit not null default 1,
+	constraint pk_categoria
+	primary key (categoria_id), 
+	constraint uq_categoria_nombre 
+	unique (nombre)
+);
+go
+
+insert into categoria (nombre, activo)
+values ('carnes frias ',default);
+
+select * from categoria;
+
+insert into categoria (nombre)
+values ('lacteos')
+
+--TODO:crear las tablas de las otras dos formas 
+--TODO: check
