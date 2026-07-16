@@ -113,3 +113,14 @@ evitas problemas de mayusculas y haces que las consultas sean mas legibles.
  - ix (index)
 
  
+ ## ALETER TABLE 
+
+ PERMITE MODDIFICAR UNA TABLA EXISTENTE 
+  
+puede :
+
+- agregar columnas
+- eliminar columnas 
+- modificar columnas 
+- agregar restricciones 
+- eliminar restricciones 

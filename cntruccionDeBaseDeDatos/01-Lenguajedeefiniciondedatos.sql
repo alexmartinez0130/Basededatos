@@ -410,4 +410,10 @@ where provedor_id=1;
 delete from provedor 
 where provedor_id=1;
 
+-- ALTER TABLE 
+
+
+
+
 ----TODO: se debe revisar el ON UPDATE NO ACTION Y LAS DEMAS  INTEGRANTES REFERENCES 
+
