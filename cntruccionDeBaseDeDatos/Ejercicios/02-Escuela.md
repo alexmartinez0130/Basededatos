@@ -53,4 +53,4 @@ ADD nombre VARCHAR (30) NOT NULL
 GO
 
 ```
-![Diagrama 3](/img/Construccion/02-Escuela.png)
+![Diagrama 2](/CntruccionDeBaseDeDatos/Construccion/02-Escuela.png)

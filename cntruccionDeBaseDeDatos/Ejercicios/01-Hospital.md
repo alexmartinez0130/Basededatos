@@ -38,4 +38,4 @@ CREATE TABLE expediente(
 );
 
 ```
-![Diagrama 1](/img/Construccion/01-Hospital.png)
+![Diagrama 1](/CntruccionDeBaseDeDatos/Construccion/01-Hospital.png)

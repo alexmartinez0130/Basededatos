@@ -163,4 +163,4 @@ CREATE TABLE order_details(
 ```
 ## Diagrama  
 
-![Diagrama 9](/img/Construccion/09-Ordenes.png)
+![Diagrama 9](/CntruccionDeBaseDeDatos/Construccion/09-Ordenes.png)

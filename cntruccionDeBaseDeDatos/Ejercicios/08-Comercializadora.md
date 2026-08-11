@@ -197,4 +197,4 @@ GO
 ```
 ## Diagrama  
 
-![Diagrama 8](/img/Construccion/08-Comercializacion.png)
+![Diagrama 8](/CntruccionDeBaseDeDatos/Construccion/08-Comercializacion.png)

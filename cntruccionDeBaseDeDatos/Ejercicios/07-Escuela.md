@@ -143,4 +143,4 @@ REFERENCES profesor(numero_profesor)
 ```
 ## Diagrama  
 
-![Diagrama 7](/img/Construccion/07-Escuela.png)
+![Diagrama 7](/CntruccionDeBaseDeDatos/Construccion/07-Escuela.png)

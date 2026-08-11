@@ -56,4 +56,4 @@ CONSTRAINT pk_detalles_pedido
 PRIMARY KEY (numero_pedido, numero_producto)
 GO
 ```
-![Diagrama 4](/img/Construccion/04-Pedidos.png)
+![Diagrama 4](/CntruccionDeBaseDeDatos/Construccion/04-Pedidos.png)
