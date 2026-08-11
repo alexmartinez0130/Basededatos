@@ -46,4 +46,4 @@ FOREIGN KEY(clave_materia)
 REFERENCES curso(clave_materia)
 
 ```
-![Diagrama 3](/CntruccionDeBaseDeDatos/Construccion/03-Inscripcion.png)
+![Diagrama 3](../Construccion/03-Inscripcion.png)

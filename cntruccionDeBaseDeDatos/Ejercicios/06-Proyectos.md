@@ -96,4 +96,4 @@ CREATE TABLE ubicacion_departamento (
 
 ## Diagrama  
 
-![Diagrama 6](/CntruccionDeBaseDeDatos/Construccion/06-Proyecto.png)
+![Diagrama 6](../Construccion/06-Proyecto.png)

@@ -101,4 +101,4 @@ CREATE TABLE works_on (
 ```
 ## Diagrama  
 
-![Diagrama 5](/CntruccionDeBaseDeDatos/Construccion/05-Office.png)
+![Diagrama 5](../Construccion/05-Office.png)

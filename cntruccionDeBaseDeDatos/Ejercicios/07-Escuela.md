@@ -142,5 +142,4 @@ FOREIGN KEY (numero_profesor)
 REFERENCES profesor(numero_profesor)
 ```
 ## Diagrama  
-
-![Diagrama 7](/CntruccionDeBaseDeDatos/Construccion/07-Escuela.png)
+![Diagrama 7](../Construccion/07-Escuela.png)
