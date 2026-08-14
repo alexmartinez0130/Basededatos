@@ -75,3 +75,4 @@ SELECT
 	ContactName
 FROM Customers AS c
 WHERE c.CompanyName LIKE '%ta%';
+
